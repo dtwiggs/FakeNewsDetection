@@ -1,0 +1,7 @@
+Model,Split,Status,Evidence,Accuracy,Precision,Recall,F1-score,Macro F1,Weighted F1,Training Time (s),Inference Time (s)
+TF-IDF + Logistic Regression,Validation,available,saved JSON,0.9868712702472293,N/A,N/A,N/A,0.9867688559074925,0.9868667052669697,56.60376763343811,N/A
+TF-IDF + Logistic Regression,Test,available,saved JSON,0.989769820971867,N/A,N/A,N/A,0.9896884511590662,0.9897654479301041,N/A,N/A
+LSTM,Validation,available,saved JSON,0.9851662404092072,N/A,N/A,N/A,0.9850541126622103,0.9851629295505361,2887.272176027298,N/A
+LSTM,Test,available,saved JSON,0.985848252344416,N/A,N/A,N/A,0.9857290606186657,0.9858386903216413,N/A,N/A
+DistilBERT,Validation,pending,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+DistilBERT,Test,pending,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
