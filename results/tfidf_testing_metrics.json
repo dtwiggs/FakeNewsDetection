@@ -1,0 +1,6 @@
+{
+    "model": "TF-IDF + Logistic Regression",
+    "test_accuracy": 0.989769820971867,
+    "test_macro_f1": 0.9896884511590662,
+    "test_weighted_f1": 0.9897654479301041
+}

@@ -1,0 +1,6 @@
+{
+    "model": "LSTM",
+    "test_accuracy": 0.985848252344416,
+    "test_macro_f1": 0.9857290606186657,
+    "test_weighted_f1": 0.9858386903216413
+}
