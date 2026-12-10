@@ -1,7 +1,10 @@
-Model,Split,Status,Evidence,Accuracy,Precision,Recall,F1-score,Macro F1,Weighted F1,Training Time (s),Inference Time (s)
-TF-IDF + Logistic Regression,Validation,available,saved JSON,0.9868712702472293,N/A,N/A,N/A,0.9867688559074925,0.9868667052669697,56.60376763343811,N/A
-TF-IDF + Logistic Regression,Test,available,saved JSON,0.989769820971867,N/A,N/A,N/A,0.9896884511590662,0.9897654479301041,N/A,N/A
-LSTM,Validation,available,saved JSON,0.9851662404092072,N/A,N/A,N/A,0.9850541126622103,0.9851629295505361,2887.272176027298,N/A
-LSTM,Test,available,saved JSON,0.985848252344416,N/A,N/A,N/A,0.9857290606186657,0.9858386903216413,N/A,N/A
-DistilBERT,Validation,pending,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
-DistilBERT,Test,pending,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+Model,Split,Status,Evidence,Articles,Accuracy,Macro Precision,Macro Recall,Macro F1,Weighted F1,Training Time (s),Inference Time (s)
+TF-IDF + Logistic Regression,Validation,available,notebook confusion matrix,5865.0,0.9868712702472293,0.9871229092406806,0.9864458610899853,0.9867688559074925,0.9868667052669697,52.85,N/A
+TF-IDF + Logistic Regression,Test,available,notebook confusion matrix,5865.0,0.989769820971867,0.9901302244455378,0.989292867353399,0.9896884511590662,0.9897654479301041,N/A,N/A
+TF-IDF + Logistic Regression,WELFake,unavailable,no verifiable artifact,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+LSTM,Validation,available,notebook confusion matrix,5865.0,0.9826086956521739,0.9831868809134197,0.9818498373423694,0.9824616673843478,0.9825966486432646,819.05,N/A
+LSTM,Test,available,notebook confusion matrix,5865.0,0.985848252344416,0.9864398844211653,0.9851268809155016,0.9857290606186657,0.9858386903216413,N/A,N/A
+LSTM,WELFake,unavailable,no verifiable artifact,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A
+DistilBERT,Validation,available,reconstructed from Joseph 037f1ee validation metrics,5865.0,0.9996589940323956,0.9996279761904762,0.9996854356715948,0.9996565872134977,0.9996590038361384,N/A,N/A
+DistilBERT,Test,provisional: input labels/overlap unverified,Joseph 037f1ee notebook confusion matrix,5866.0,0.9998295260825094,0.9998139188686267,0.9998427672955974,0.9998283134027905,0.999829528542306,N/A,N/A
+DistilBERT,WELFake,provisional: input labels/overlap unverified,Joseph 037f1ee notebook confusion matrix,71351.0,0.8326582668778293,0.8614570487941087,0.830085043146683,0.8284486307080541,0.8289371247683742,N/A,N/A
